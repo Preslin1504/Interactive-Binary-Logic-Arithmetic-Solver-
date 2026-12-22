@@ -15,6 +15,9 @@ To design and simulate a 4-bit binary adder/subtractor circuit using logic ICs, 
 - Breadboard
 - Jumper wires
 - 5V DC power supply
+  
+## Complete circuit diagram
+<img width="1528" height="635" alt="4 Bit ADDER SUBTRACTOR" src="https://github.com/user-attachments/assets/cf6a3001-bc31-4fbb-8444-86fbe3a94ce8" />
 
 ## 4. Working Principle
 
@@ -35,8 +38,10 @@ The circuit uses a 74HC83 adder IC and 74HC86 XOR gate IC.
 
 ## 6. Example Operations
 example 1:
+
 <img width="526" height="356" alt="image" src="https://github.com/user-attachments/assets/c5afc60f-f0df-427c-a59c-223c6326d1fa" />
 example2:
+
 <img width="667" height="376" alt="image" src="https://github.com/user-attachments/assets/27e536fc-cb65-4daa-87ce-ed7b05057bb9" />
 
 ## 7. Truth Table
